@@ -70,7 +70,7 @@ jobs:
       - name: "Set up Git repository"
         uses: actions/checkout@v2
 
-      - name: "Latest Release"
+      - name: "Latest Releas"
         uses: ncipollo/release-action@v1
         with:
           name: "Latest Release"
