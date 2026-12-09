@@ -73,7 +73,7 @@ jobs:
       - name: "Latest Release"
         uses: ncipollo/release-action@v1
         with:
-          name: "Latest Release"
+          name: "Latest Releaaase"
           body: |
            Release of success build for latest commit on `${{ github.head_ref || github.ref_name }}`.
 
