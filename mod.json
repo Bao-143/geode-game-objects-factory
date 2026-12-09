@@ -8,7 +8,7 @@
 	},
 	"early-load": true,
 	"version": "1.9.0",
-	"id": "bao143.game-objects-factory",
+	"id": "bao143.game-objects-factory-old",
 	"name": "Game Objects Factory",
 	"developers": [ "lil2kki", "Arrhythmiagamer23", "Bao143" ],
 	"description": "The custom game objects thing for devs.",
