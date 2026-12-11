@@ -501,7 +501,7 @@ namespace GameObjectsFactory {
 
 
     /**
-     * Helper function to create a configuration for custom pad
+     * Helper function to create a configuration for custom drop pad
      *
      * @param objectID - Your custom object ID
      * @param spriteFrame - Sprite frame for the object
